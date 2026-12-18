@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+
+# Runtime user data / local caches
+profile.json
+snapshot.json
+stats-cache.json
+*.tmp
+
+# Personal avatar synced locally when a user uploads one
+assets/logo.png
+assets/profile-avatar.png

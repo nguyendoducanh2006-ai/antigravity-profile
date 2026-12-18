@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-profile",
+  "displayName": "Antigravity Profile",
+  "version": "1.0.0",
+  "description": "Personal usage profile dashboard inside Antigravity with live token metrics, activity heatmap, top plugins, and insights computed from local conversation logs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open my Antigravity Profile dashboard",
+    "Show my token activity and streaks for this year",
+    "Summarize my top plugins, reasoning tier, and skills used"
+  ]
+}
